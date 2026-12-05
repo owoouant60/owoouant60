@@ -44,6 +44,14 @@ CATIA 설계와 CAE 해석을 바탕으로, 반복되는 설계 작업을 도구
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)
 
+### 보유 장비
+
+| 장비 | 종류 | 쓰는 곳 |
+|---|---|---|
+| Bambu Lab P1S | FDM 3D 프린터 (밀폐형) | 시제품·지그 부품 출력 |
+| Bambu Lab A1 | FDM 3D 프린터 | 시제품 부품 출력 |
+| myCobot 280 | 6축 로봇팔 | 관절·그리퍼 동작 점검, 로봇팔 구조와 제어 학습 |
+
 ---
 
 ### 자격증
